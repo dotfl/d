@@ -1,0 +1,244 @@
+<!DOCTYPE html>    <html lang="id">    
+<head>    
+<meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<title>Dotehh</title>    <style>    
+body {    
+    font-family: Arial, sans-serif;    
+    background: linear-gradient(135deg, #4e73df, #1cc88a);    
+    margin: 0;    
+    padding: 20px;    
+}    
+    
+.card {    
+    background: white;    
+    padding: 25px;    
+    border-radius: 15px;    
+    max-width: 500px;    
+    margin: auto;    
+    text-align: center;    
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);    
+}    
+    
+.profile-img {    
+    width: 120px;    
+    height: 120px;    
+    border-radius: 50%;    
+    object-fit: cover;    
+    border: 4px solid #4e73df;    
+    margin-bottom: 10px;    
+}    
+    
+h1 {    
+    margin: 10px 0 5px;    
+}    
+    
+.nickname {    
+    font-size: 16px;    
+    color: #777;    
+    font-style: italic;    
+    margin-bottom: 10px;    
+}    
+    
+.social {    
+    margin-bottom: 15px;    
+}    
+    
+.social a {    
+    display: inline-block;    
+    margin: 5px;    
+    padding: 8px 15px;    
+    color: white;    
+    text-decoration: none;    
+    border-radius: 8px;    
+    font-weight: bold;    
+    transition: 0.3s;    
+}    
+    
+.fb-btn { background-color: #1877f2; }    
+.fb-btn:hover { background-color: #0d5fd8; transform: scale(1.05);}    
+    
+.ig-btn {    
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);    
+}    
+.ig-btn:hover { transform: scale(1.05);}    
+    
+.wa-btn { background-color: #25D366;}    
+.wa-btn:hover { background-color: #1ebe5d; transform: scale(1.05);}
+
+.tt-btn {
+    background-color: #028;
+}
+
+.tt-btn:hover { background-color: #9b59b6; transform: scale(1.05);}
+    
+.warning {  
+    background: #fff3cd;  
+    border-left: 5px solid #ffc107;  
+    padding: 12px;  
+    border-radius: 8px;  
+    margin-bottom: 15px;  
+    font-size: 13px;  
+    color: #856404;  
+    text-align: left;  
+}  
+  
+.info-box {  
+    background: #f8f9fa;  
+    padding: 15px;  
+    border-radius: 10px;  
+    text-align: left;  
+    font-size: 14px;  
+    margin-top: 15px;  
+    line-height: 1.6;  
+}  
+    
+.gallery {    
+    display: flex;    
+    flex-wrap: wrap;    
+    gap: 10px;    
+    margin-top: 15px;    
+}    
+    
+.gallery img {    
+    width: calc(33.33% - 10px);    
+    height: 90px;    
+    object-fit: cover;    
+    border-radius: 10px;    
+    cursor: pointer;    
+    transition: 0.3s;    
+}    
+    
+/* WARNA PER KATEGORI */
+.img-01 { border: 3px solid #4e73df; }   /* biru */
+.img-a  { border: 3px solid #1cc88a; }   /* hijau */
+.img-b  { border: 3px solid #f6c23e; }   /* kuning */
+.img-c  { border: 3px solid #e74a3b; }   /* merah */
+.img-d  { border: 3px solid #9b59b6; }   /* ungu */
+
+.gallery img:hover {    
+    transform: scale(1.05);    
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}    
+    
+.modal {    
+    display: none;    
+    position: fixed;    
+    z-index: 999;    
+    padding-top: 60px;    
+    left: 0;    
+    top: 0;    
+    width: 100%;    
+    height: 100%;    
+    background-color: rgba(0,0,0,0.8);    
+}    
+    
+.modal img {    
+    margin: auto;    
+    display: block;    
+    width: 80%;    
+    max-width: 500px;    
+    border-radius: 10px;    
+}    
+    
+.close {    
+    position: absolute;    
+    top: 20px;    
+    right: 35px;    
+    color: white;    
+    font-size: 30px;    
+    font-weight: bold;    
+    cursor: pointer;    
+}    
+</style>    </head>    <body>    <div class="card">    <div class="warning">  
+    ⚠️ <strong>Perhatian:</strong><br>  
+    Jangan sampai terkena modus seperti ini.<br><br>  
+    Harap Berhati-hati.  
+</div>  
+
+<img src="Foto/Profil.jpg" class="profile-img">    
+    
+<h1>Rialdi Pramana</h1>    
+<p class="nickname">Dotehh_ Leader Fairy Land</p>    
+
+<div class="social">    
+    <a href="https://www.facebook.com/share/1Td3AmmbC7/" target="_blank" class="fb-btn">Facebook</a>    
+    <a href="https://www.instagram.com/dotehh_" target="_blank" class="ig-btn">Instagram</a>    
+    <a href="https://wa.me/6281233451946" target="_blank" class="wa-btn">WhatsApp</a>
+     <a href="https://www.tiktok.com/@dotehh_?_r=1&_t=ZS-95hBAdAz052" target="_blank" class="tt-btn">Tiktok</a>
+</div>    
+
+<div class="info-box">  
+    <strong>Informasi Pribadi:</strong><br>  
+    Nama: Rialdi Pramana<br>  
+    Username: Dotehh_<br>  
+    Domisili: Kota Semarang, Jawa Tengah<br><br>  
+
+    <strong>Alamat:</strong><br>  
+    Pendurungan Kidul, Pedurungan,<br>  
+    Kota Semarang<br><br>  
+
+    <strong>Riwayat Pendidikan:</strong><br>  
+    SD -<br>  
+    SMPN 29 Semarang<br>  
+    SMKN 8 Semarang  
+</div>
+
+<style>
+.section-title {
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    text-align: left;
+    font-size: 16px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    margin-bottom: 15px;
+}
+</style><!-- 01 --><div class="section-title">01</div>
+<div class="gallery">    
+    <img src="Foto/02.jpg" class="img-01" onclick="openModal(this)">
+    <img src="Foto/03.jpg" class="img-01" onclick="openModal(this)">
+    
+</div><!-- A --><div class="section-title">A</div>
+<div class="gallery">    
+    <img src="Foto/A1.png" class="img-a" onclick="openModal(this)">    
+    <img src="Foto/A2.png" class="img-a" onclick="openModal(this)">    
+    <img src="Foto/A3.jpg" class="img-a" onclick="openModal(this)">    
+    <img src="Foto/A4.png" class="img-a" onclick="openModal(this)">  
+</div><!-- B --><div class="section-title">B</div>
+<div class="gallery">    
+    <img src="Foto/B.png" class="img-b" onclick="openModal(this)">    
+    <img src="Foto/B1.jpg" class="img-b" onclick="openModal(this)">  
+</div><!-- C --><div class="section-title">C</div>
+<div class="gallery">    
+    <img src="Foto/C.jpg" class="img-c" onclick="openModal(this)">    
+    <img src="Foto/C1.jpg" class="img-c" onclick="openModal(this)">    
+</div><!-- D --><div class="section-title">D</div>
+<div class="gallery">    
+    <img src="Foto/D.jpg" class="img-d" onclick="openModal(this)">    
+    <img src="Foto/D1.jpg" class="img-d" onclick="openModal(this)">    
+    <img src="Foto/D2.jpg" class="img-d" onclick="openModal(this)">  
+    <img src="Foto/D3.jpg" class="img-d" onclick="openModal(this)">    
+    <img src="Foto/D5.jpg" class="img-d" onclick="openModal(this)">    
+    <img src="Foto/D6.jpg" class="img-d" onclick="openModal(this)">    
+</div>    
+
+</div>    <div id="myModal" class="modal" onclick="closeModal()">    
+    <span class="close">&times;</span>    
+    <img id="modalImg">    
+</div>    <script>    
+function openModal(img) {    
+    document.getElementById("myModal").style.display = "block";    
+    document.getElementById("modalImg").src = img.src;    
+}    
+    
+function closeModal() {    
+    document.getElementById("myModal").style.display = "none";    
+}    
+</script>    </body>    
+</html>
